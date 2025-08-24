@@ -15,7 +15,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Configuration
-WEBHOOK_SECRET = os.getenv("WEBHOOK_SECRET", "your-webhook-secret")
+WEBHOOK_SECRET = os.getenv("WEBHOOK_SECRET")
 HF_TOKEN = os.getenv("HF_TOKEN")
 HF_MODEL = os.getenv("HF_MODEL", "microsoft/DialoGPT-medium")
 # Use a valid provider literal from the documentation
